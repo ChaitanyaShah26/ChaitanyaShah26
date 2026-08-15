@@ -64,6 +64,8 @@ _**I am a Third Year Engineering Student at SVKM's Dwarkadas J. Sanghvi College 
     <img alt="MySQL" title="MySQL" src="https://go-skill-icons.vercel.app/api/icons?i=mysql"/>
     <img alt="Supabase" title="Supabase" src="https://go-skill-icons.vercel.app/api/icons?i=supabase"/>
     <img alt="MongoDB" title="MongoDB" src="https://go-skill-icons.vercel.app/api/icons?i=mongodb"/>
+    <img alt="DBeaver" title="DBeaver" src="https://go-skill-icons.vercel.app/api/icons?i=dbeaver"/>
+    <img alt="Pinecone" title="Pinecone" src="https://go-skill-icons.vercel.app/api/icons?i=pinecone"/>
     <img alt="Markdown" title="Markdown" src="https://go-skill-icons.vercel.app/api/icons?i=markdown"/>
     <img alt="Git" title="Git" src="https://go-skill-icons.vercel.app/api/icons?i=git"/>
     <img alt="GitBash" title="Git Bash" src="https://go-skill-icons.vercel.app/api/icons?i=gitbash"/>
@@ -83,20 +85,14 @@ _**I am a Third Year Engineering Student at SVKM's Dwarkadas J. Sanghvi College 
     <img alt="Matplotlib" title="Matplotlib" src="https://go-skill-icons.vercel.app/api/icons?i=matplotlib"/>
     <img alt="Seaborn" title="Jupyter" src="https://go-skill-icons.vercel.app/api/icons?i=seaborn"/>
     <img alt="Google Colab" title="Google Colab" src="https://go-skill-icons.vercel.app/api/icons?i=googlecolab"/>
-    <img alt="Canva" title="Canva" src="https://go-skill-icons.vercel.app/api/icons?i=canva"/>
-    <img alt="Figma" title="Figma" src="https://go-skill-icons.vercel.app/api/icons?i=figma"/>
-    <img alt="Framer" title="Framer" src="https://go-skill-icons.vercel.app/api/icons?i=framer"/>
     <img alt="GitHub Pages" title="Github Pages" src="https://go-skill-icons.vercel.app/api/icons?i=githubpages"/>
     <img alt="Vercel" title="Vercel" src="https://go-skill-icons.vercel.app/api/icons?i=vercel"/>
     <img alt="Netlify" title="Netlify" src="https://go-skill-icons.vercel.app/api/icons?i=netlify"/>
     <img alt="Render" title="Render" src="https://go-skill-icons.vercel.app/api/icons?i=render"/>
     <img alt="Sublime" title="Sublime" src="https://go-skill-icons.vercel.app/api/icons?i=sublime"/>
     <img alt="VS Code" title="VS Code" src="https://go-skill-icons.vercel.app/api/icons?i=vscode"/>
-    <img alt="Notion" title="Notion" src="https://go-skill-icons.vercel.app/api/icons?i=notion"/>
-    <img alt="MS Word" title="MS Word" src="https://go-skill-icons.vercel.app/api/icons?i=word"/>
-    <img alt="MS Excel" title="MS Excel" src="https://go-skill-icons.vercel.app/api/icons?i=excel"/>
-    <img alt="MS Powerpoint" title="MS PowerPoint" src="https://go-skill-icons.vercel.app/api/icons?i=powerpoint"/>
-    <img alt="MS Teams" title="MS Teams" src="https://go-skill-icons.vercel.app/api/icons?i=teams"/>
+    <img alt="Cursor" title="Cursor" src="https://go-skill-icons.vercel.app/api/icons?i=cursor"/>
+    <img alt="Prettier" title="Prettier" src="https://go-skill-icons.vercel.app/api/icons?i=prettier"/>
     <img alt="Groq" title="Groq" src="https://go-skill-icons.vercel.app/api/icons?i=groq"/>
     <img alt="ChatGPT" title="ChatGPT" src="https://go-skill-icons.vercel.app/api/icons?i=chatgpt"/>
     <img alt="MS Copilot" title="MS Copilot" src="https://go-skill-icons.vercel.app/api/icons?i=microsoftcopilot"/>
@@ -104,10 +100,24 @@ _**I am a Third Year Engineering Student at SVKM's Dwarkadas J. Sanghvi College 
     <img alt="GitHub Copilot" title="GitHub Copilot" src="https://go-skill-icons.vercel.app/api/icons?i=githubcopilot"/>
     <img alt="Claude" title="Claude" src="https://go-skill-icons.vercel.app/api/icons?i=claude"/>
     <img alt="Ollama" title="Ollama" src="https://go-skill-icons.vercel.app/api/icons?i=ollama"/>
+    <img alt="Canva" title="Canva" src="https://go-skill-icons.vercel.app/api/icons?i=canva"/>
+    <img alt="Figma" title="Figma" src="https://go-skill-icons.vercel.app/api/icons?i=figma"/>
+    <img alt="Framer" title="Framer" src="https://go-skill-icons.vercel.app/api/icons?i=framer"/>
     <img alt="Windows" title="Windows" src="https://go-skill-icons.vercel.app/api/icons?i=windows"/>
+    <img alt="macOS" title="macOS" src="https://go-skill-icons.vercel.app/api/icons?i=macos"/>
+    <img alt="Linux" title="Linux" src="https://go-skill-icons.vercel.app/api/icons?i=linux"/>
+    <img alt="WSL" title="WSL" src="https://go-skill-icons.vercel.app/api/icons?i=wsl"/>
+    <img alt="HuggingFace" title="HuggingFace" src="https://go-skill-icons.vercel.app/api/icons?i=huggingface"/>
     <img alt="Chrome" title="Chrome" src="https://go-skill-icons.vercel.app/api/icons?i=chrome"/>
     <img alt="Edge" title="Edge" src="https://go-skill-icons.vercel.app/api/icons?i=edge"/>
     <img alt="Arc" title="Arc" src="https://go-skill-icons.vercel.app/api/icons?i=arcbrowser"/>
+    <img alt="Notion" title="Notion" src="https://go-skill-icons.vercel.app/api/icons?i=notion"/>
+    <img alt="MS Word" title="MS Word" src="https://go-skill-icons.vercel.app/api/icons?i=word"/>
+    <img alt="MS Excel" title="MS Excel" src="https://go-skill-icons.vercel.app/api/icons?i=excel"/>
+    <img alt="MS Powerpoint" title="MS PowerPoint" src="https://go-skill-icons.vercel.app/api/icons?i=powerpoint"/>
+    <img alt="MS Teams" title="MS Teams" src="https://go-skill-icons.vercel.app/api/icons?i=teams"/>
+    <img alt="Discord" title="Discord" src="https://go-skill-icons.vercel.app/api/icons?i=discord"/>
+    <img alt="Slack" title="Slack" src="https://go-skill-icons.vercel.app/api/icons?i=slack"/>
 </div>
 <!-- <p align="center">
     <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChaitanyaShah26&theme=github_dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact&card_width=320&langs_count=20" alt="Most Used Languages"/>
