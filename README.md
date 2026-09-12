@@ -53,7 +53,7 @@ _**I am a Third Year Engineering Student at SVKM's Dwarkadas J. Sanghvi College 
     <img alt="Python" title="Python" src="https://go-skill-icons.vercel.app/api/icons?i=python"/>
     <img alt="HTML" title="HTML" src="https://go-skill-icons.vercel.app/api/icons?i=html"/>
     <img alt="CSS" title="CSS" src="https://go-skill-icons.vercel.app/api/icons?i=css"/>
-    <img alt="Bootstrap" title="Bootstrap" src="https://go-skill-icons.vercel.app/api/icons?i=bootstrap"/>
+    <img alt="Bootstrap" title="Bootstrap" src="https://skills.syvixor.com/api/icons?i=bootstrap"/>
     <img alt="TailwindCSS" title="Tailwind CSS" src="https://go-skill-icons.vercel.app/api/icons?i=tailwind"/>
     <img alt="JS" title="JavaScript" src="https://go-skill-icons.vercel.app/api/icons?i=javascript"/>
     <img alt="React" title="React" src="https://go-skill-icons.vercel.app/api/icons?i=react"/>
@@ -62,8 +62,10 @@ _**I am a Third Year Engineering Student at SVKM's Dwarkadas J. Sanghvi College 
     <img alt="Shadcn" title="Shadcn" src="https://go-skill-icons.vercel.app/api/icons?i=shadcn"/>
     <img alt="React Router" title="React Router" src="https://go-skill-icons.vercel.app/api/icons?i=reactrouter"/>
     <img alt="Next.js" title="Next.js" src="https://go-skill-icons.vercel.app/api/icons?i=nextjs"/>
-    <img alt="FastAPI" title="FastAPI" src="https://go-skill-icons.vercel.app/api/icons?i=fastapi"/>
+    <img alt="Clerk" title="Clerk" src="https://skills.syvixor.com/api/icons?i=clerk"/>
+    <img alt="FastAPI" title="FastAPI" src="https://skills.syvixor.com/api/icons?i=fastapi"/>
     <img alt="MySQL" title="MySQL" src="https://go-skill-icons.vercel.app/api/icons?i=mysql"/>
+    <img alt="PostgreSQL" title="PostgreSQL" src="https://skills.syvixor.com/api/icons?i=postgresql"/>
     <img alt="Supabase" title="Supabase" src="https://go-skill-icons.vercel.app/api/icons?i=supabase"/>
     <img alt="MongoDB" title="MongoDB" src="https://go-skill-icons.vercel.app/api/icons?i=mongodb"/>
     <img alt="DBeaver" title="DBeaver" src="https://go-skill-icons.vercel.app/api/icons?i=dbeaver"/>
@@ -76,6 +78,9 @@ _**I am a Third Year Engineering Student at SVKM's Dwarkadas J. Sanghvi College 
     <img alt="Node.js" title="Node.js" src="https://go-skill-icons.vercel.app/api/icons?i=nodejs"/>
     <img alt="Express.js" title="Express.js" src="https://go-skill-icons.vercel.app/api/icons?i=expressjs"/>
     <img alt="API" title="API" src="https://go-skill-icons.vercel.app/api/icons?i=api"/>
+    <img alt="Postman" title="Postman" src="https://skills.syvixor.com/api/icons?i=postman"/>
+    <img alt="cURL" title="cURL" src="https://skills.syvixor.com/api/icons?i=curl"/>
+    <img alt="ngrok" title="ngrok" src="https://skills.syvixor.com/api/icons?i=ngrok"/>
     <img alt="JSON" title="JSON" src="https://go-skill-icons.vercel.app/api/icons?i=json"/>
     <img alt="Streamlit" title="Streamlit" src="https://go-skill-icons.vercel.app/api/icons?i=streamlit"/>
     <img alt="PowerBI" title="PowerBI" src="https://go-skill-icons.vercel.app/api/icons?i=pbi"/>
@@ -91,20 +96,24 @@ _**I am a Third Year Engineering Student at SVKM's Dwarkadas J. Sanghvi College 
     <img alt="Vercel" title="Vercel" src="https://go-skill-icons.vercel.app/api/icons?i=vercel"/>
     <img alt="Netlify" title="Netlify" src="https://go-skill-icons.vercel.app/api/icons?i=netlify"/>
     <img alt="Render" title="Render" src="https://go-skill-icons.vercel.app/api/icons?i=render"/>
+    <img alt="Vim" title="Vim" src="https://skills.syvixor.com/api/icons?i=vim"/>
     <img alt="Sublime" title="Sublime" src="https://go-skill-icons.vercel.app/api/icons?i=sublime"/>
     <img alt="VS Code" title="VS Code" src="https://go-skill-icons.vercel.app/api/icons?i=vscode"/>
     <img alt="Cursor" title="Cursor" src="https://go-skill-icons.vercel.app/api/icons?i=cursor"/>
-    <img alt="Prettier" title="Prettier" src="https://go-skill-icons.vercel.app/api/icons?i=prettier"/>
+    <img alt="Google Antigravity" title="Google Antigravity" src="https://skills.syvixor.com/api/icons?i=antigravity"/>
+    <img alt="OpenCode" title="OpenCode" src="https://skills.syvixor.com/api/icons?i=opencode"/>
+    <img alt="Open WebUI" title="Open WebUI" src="https://skills.syvixor.com/api/icons?i=openwebui"/>
     <img alt="Groq" title="Groq" src="https://go-skill-icons.vercel.app/api/icons?i=groq"/>
     <img alt="ChatGPT" title="ChatGPT" src="https://go-skill-icons.vercel.app/api/icons?i=chatgpt"/>
     <img alt="MS Copilot" title="MS Copilot" src="https://go-skill-icons.vercel.app/api/icons?i=microsoftcopilot"/>
-    <img alt="Gemini" title="Gemini" src="https://go-skill-icons.vercel.app/api/icons?i=gemini"/>
+    <img alt="Gemini" title="Gemini" src="https://skills.syvixor.com/api/icons?i=gemini"/>
     <img alt="GitHub Copilot" title="GitHub Copilot" src="https://go-skill-icons.vercel.app/api/icons?i=githubcopilot"/>
     <img alt="Claude" title="Claude" src="https://go-skill-icons.vercel.app/api/icons?i=claude"/>
     <img alt="Ollama" title="Ollama" src="https://go-skill-icons.vercel.app/api/icons?i=ollama"/>
+    <img alt="LM Studio" title="LM Studio" src="https://skills.syvixor.com/api/icons?i=lmstudio"/>
     <img alt="Canva" title="Canva" src="https://go-skill-icons.vercel.app/api/icons?i=canva"/>
     <img alt="Figma" title="Figma" src="https://go-skill-icons.vercel.app/api/icons?i=figma"/>
-    <img alt="Framer" title="Framer" src="https://go-skill-icons.vercel.app/api/icons?i=framer"/>
+    <img alt="Framer" title="Framer" src="https://skills.syvixor.com/api/icons?i=framer"/>
     <img alt="Windows" title="Windows" src="https://go-skill-icons.vercel.app/api/icons?i=windows"/>
     <img alt="macOS" title="macOS" src="https://go-skill-icons.vercel.app/api/icons?i=macos"/>
     <img alt="Linux" title="Linux" src="https://go-skill-icons.vercel.app/api/icons?i=linux"/>
@@ -117,9 +126,14 @@ _**I am a Third Year Engineering Student at SVKM's Dwarkadas J. Sanghvi College 
     <img alt="MS Word" title="MS Word" src="https://go-skill-icons.vercel.app/api/icons?i=word"/>
     <img alt="MS Excel" title="MS Excel" src="https://go-skill-icons.vercel.app/api/icons?i=excel"/>
     <img alt="MS Powerpoint" title="MS PowerPoint" src="https://go-skill-icons.vercel.app/api/icons?i=powerpoint"/>
+    <img alt="Google Docs" title="Google Docs" src="https://skills.syvixor.com/api/icons?i=googledocs"/>
+    <img alt="Google Sheets" title="Google Sheets" src="https://skills.syvixor.com/api/icons?i=googlesheets"/>
+    <img alt="Google Slides" title="Google Slides" src="https://skills.syvixor.com/api/icons?i=googleslides"/>
     <img alt="MS Teams" title="MS Teams" src="https://go-skill-icons.vercel.app/api/icons?i=teams"/>
     <img alt="Discord" title="Discord" src="https://go-skill-icons.vercel.app/api/icons?i=discord"/>
     <img alt="Slack" title="Slack" src="https://go-skill-icons.vercel.app/api/icons?i=slack"/>
+    <img alt="Jira" title="Jira" src="https://skills.syvixor.com/api/icons?i=jira"/>
+    <img alt="LeetCode" title="LeetCode" src="https://skills.syvixor.com/api/icons?i=leetcode"/>
 </div>
 <!-- <p align="center">
     <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChaitanyaShah26&theme=github_dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact&card_width=320&langs_count=20" alt="Most Used Languages"/>
