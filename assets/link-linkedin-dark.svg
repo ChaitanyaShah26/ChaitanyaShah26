@@ -17,10 +17,8 @@
 </style><defs><clipPath id="in"><rect x="2" y="-30" width="836" height="140"/></clipPath></defs>
 <rect x="2" y="-30" width="836" height="140" fill="#0a0e1a" />
 <g clip-path="url(#in)">
-<path d="M410 105.2l1.8 4.8 4 10 M626.3 -30l2.3 10 1.4 6.5 " fill="none" stroke="#8fd6c5" stroke-width="1" stroke-opacity=".13" stroke-linejoin="round"/>
-<circle cx="412.33" cy="-13.26" r="1.48" fill="#eee9dc" class="twinkle" style="animation-delay:-2.6s"/>
-<circle cx="458.3" cy="-2.1" r="0.99" fill="#eee9dc" class="twinkle" style="animation-delay:-3.5s"/>
-<circle cx="432.33" cy="91.07" r="1.56" fill="#eee9dc" class="twinkle" style="animation-delay:-3.1s"/>
+<path d="M606.6 -30l3.4 8.5 0.6 1.5 3.7 10 3.4 10 2.3 7.5 0.8 2.5 2.9 10 2.6 10 2.3 10 1.4 6.5 " fill="none" stroke="#8fd6c5" stroke-width="1" stroke-opacity=".13" stroke-linejoin="round"/>
+<circle cx="412.33" cy="46.74" r="1.48" fill="#eee9dc" class="twinkle" style="animation-delay:-2.6s"/>
 </g>
 <rect x="2" y="-30" width="836" height="140" fill="none" stroke="#5b6884" stroke-width="1.2" />
 <path d="M420 -10V90" fill="none" stroke="#7a5e3b" stroke-width="2.4" />

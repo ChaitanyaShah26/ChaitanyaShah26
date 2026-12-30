@@ -17,12 +17,11 @@
 </style><defs><clipPath id="in"><rect x="2" y="-30" width="836" height="160"/></clipPath></defs>
 <rect x="2" y="-30" width="836" height="160" fill="#0a0e1a" />
 <g clip-path="url(#in)">
-<path d="M16.4 140l-2 -10 -1.8 -10 -1.5 -10 -1.1 -9.4 -0.1 -0.6 -0.7 -10 -0.3 -10 0.2 -10 0.9 -9.7 0 -0.3 1.9 -10 2.9 -10 4.3 -10 0.9 -1.6 5.4 -8.4 4.6 -5.7 4.2 -4.3 5.8 -5.1 6.7 -4.9 3.3 -2.2 10 -5.6 4.4 -2.2 5.6 -2.6 10 -4.1 9.2 -3.3 0.8 -0.3 10 -3.3 10 -3.1 10 -2.9 1.6 -0.4 M386.3 -30l3.7 7.3 1.2 2.7 4.3 10 4.3 10 0.2 0.4 3.8 9.6 4 10 2.2 5.2 1.8 4.8 4 10 4 10 0.2 0.4 3.9 9.6 4.1 10 2 4.6 2.2 5.4 4.3 10 3.5 7.9 0.9 2.1 4.4 10 4.6 10 0.1 0.2 4.6 9.8 4.7 10 M618.5 140l0.2 -10 0.7 -10 0.6 -5.4 0.5 -4.6 1.4 -10 1.7 -10 1.8 -10 2 -10 1.9 -10 0.7 -3.8 1.2 -6.2 1.7 -10 1.6 -10 1.3 -10 1 -10 0.7 -10 0.5 -10 0.1 -10 -0.2 -10 " fill="none" stroke="#8fd6c5" stroke-width="1" stroke-opacity=".13" stroke-linejoin="round"/>
-<circle cx="339.9" cy="-7.86" r="1.53" fill="#eee9dc" class="twinkle" style="animation-delay:-2.2s"/>
-<circle cx="432.33" cy="11.07" r="1.56" fill="#eee9dc" class="twinkle" style="animation-delay:-3.1s"/>
-<circle cx="769.52" cy="20.88" r="1.03" fill="#e9ae5c" class="twinkle" style="animation-delay:-0.0s"/>
-<circle cx="209.76" cy="43.35" r="1.15" fill="#eee9dc" class="twinkle" style="animation-delay:-0.9s"/>
-<circle cx="17.5" cy="104.28" r="1.54" fill="#eee9dc" class="twinkle" style="animation-delay:-2.7s"/>
+<path d="M8.9 140l0.2 -10 0.9 -9.7 0 -0.3 1.9 -10 2.9 -10 4.3 -10 0.9 -1.6 5.4 -8.4 4.6 -5.7 4.2 -4.3 5.8 -5.1 6.7 -4.9 3.3 -2.2 10 -5.6 4.4 -2.2 5.6 -2.6 10 -4.1 9.2 -3.3 0.8 -0.3 10 -3.3 10 -3.1 10 -2.9 1.6 -0.4 8.4 -2.4 10 -2.7 10 -2.7 8.5 -2.2 1.5 -0.4 10 -2.9 10 -2.8 10 -2.8 3.8 -1.1 6.2 -2 10 -3.3 10 -3.3 4.4 -1.4 5.6 -2.2 10 -3.9 10 -3.8 0.1 -0.1 9.9 -4.4 10 -4.2 3.8 -1.4 6.2 -2.8 10 -3.8 10 -2.8 4.1 -0.6 M324.2 -30l5.8 1.2 10 4 7.5 4.8 2.5 1.6 9.5 8.4 0.5 0.5 8.1 9.5 1.9 2.3 5.1 7.7 4.9 7.8 1.2 2.2 5.1 10 3.7 7.3 1.2 2.7 4.3 10 4.3 10 0.2 0.4 3.8 9.6 4 10 2.2 5.2 1.8 4.8 4 10 4 10 0.2 0.4 3.9 9.6 4.1 10 2 4.6 2.2 5.4 M625.4 140l2 -10 1.9 -10 0.7 -3.8 1.2 -6.2 1.7 -10 1.6 -10 1.3 -10 1 -10 0.7 -10 0.5 -10 0.1 -10 -0.2 -10 -0.5 -10 -0.8 -10 -1 -10 -1.4 -10 -1.6 -10 -1.9 -10 " fill="none" stroke="#8fd6c5" stroke-width="1" stroke-opacity=".13" stroke-linejoin="round"/>
+<circle cx="458.3" cy="-22.1" r="0.99" fill="#eee9dc" class="twinkle" style="animation-delay:-3.5s"/>
+<circle cx="800.1" cy="0.79" r="1.18" fill="#e9ae5c" class="twinkle" style="animation-delay:-0.4s"/>
+<circle cx="130.71" cy="25.92" r="1.78" fill="#eee9dc" class="twinkle" style="animation-delay:-1.3s"/>
+<circle cx="769.52" cy="80.88" r="1.03" fill="#e9ae5c" class="twinkle" style="animation-delay:-0.0s"/>
 </g>
 <rect x="2" y="-30" width="836" height="160" fill="none" stroke="#5b6884" stroke-width="1.2" />
 <path d="M420 -10V110" fill="none" stroke="#7a5e3b" stroke-width="2.4" />
