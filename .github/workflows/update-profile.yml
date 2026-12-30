@@ -1,0 +1,74 @@
+name: Update profile
+
+on:
+  schedule:
+    - cron: "17 0,6,12,18 * * *"        # every six hours. GitHub uses UTC and may start a few minutes late
+  workflow_dispatch:                   # the "Run workflow" button on the Actions tab
+  push:
+    branches: [main]
+    paths:
+      - profile.toml
+      - README.md
+      - generator/**
+      - .github/workflows/update-profile.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      # If GitHub has a hiccup, this keeps the last good numbers, and the page is still redrawn.
+      - name: Get fresh numbers
+        id: numbers
+        continue-on-error: true
+        run: python generator/fetch.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Draw the page
+        run: python generator/render.py
+
+      - name: Check the result
+        run: python -m unittest discover generator/tests
+
+      - name: Save changes
+        env:
+          COMMIT_NAME: ${{ secrets.PROFILE_COMMIT_NAME }}
+          COMMIT_EMAIL: ${{ secrets.PROFILE_COMMIT_EMAIL }}
+        run: |
+          git add --all README.md TROPHIES.md assets generator/data.json generator/logos.json generator/new-logos
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          if [ -z "$COMMIT_NAME" ] || [ -z "$COMMIT_EMAIL" ]; then
+            echo "::error::Add the repository secrets PROFILE_COMMIT_NAME and PROFILE_COMMIT_EMAIL. See docs/GUIDE.md."
+            exit 1
+          fi
+          # You are the author, so the commit counts on your profile. GitHub Actions is the committer and a co-author.
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit --author="$COMMIT_NAME <$COMMIT_EMAIL>" -m "Update profile" \
+            -m "Co-authored-by: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>"
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+      - name: Report old numbers
+        if: steps.numbers.outcome == 'failure'
+        run: |
+          echo "::error::The page was redrawn, but fresh numbers could not be loaded. See 'Get fresh numbers'."
+          exit 1
