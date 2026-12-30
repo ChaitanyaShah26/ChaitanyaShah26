@@ -12,9 +12,8 @@ fields = ["AI", "LLM", "RAG", "MCP", "Agents", "Full stack"]
 # **bold** stands out. Leave an empty line between paragraphs.
 about = """
 I am a **GenAI Intern at FatakPay** and a final-year **B.Tech student in AI and Data Science** at Dwarkadas J. Sanghvi College of Engineering. Most of my projects pair an LLM or a small team of agents with a web app people can use.
-
-I also maintain **schematic**, an open-source Agent Skill, and wrote a hands-on **Git and GitHub guide** for beginners.
 """
+# I also maintain **schematic**, an open-source Agent Skill, and wrote a hands-on **Git and GitHub guide** for beginners.
 
 
 # ---------------------------------------------------------------- LINKS
