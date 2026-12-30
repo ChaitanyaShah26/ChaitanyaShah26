@@ -52,7 +52,7 @@
 <circle cx="420" cy="604" r="5" fill="#97590c" />
 <rect x="60" y="120" width="540" height="330" fill="#f6f2e8" stroke="#7d8496" stroke-width="1.4" rx="3" />
 <text x="80" y="152" font-family="plex-600, Consolas, monospace" font-size="17" fill="#151b2c">Last 30 days</text>
-<text x="580" y="152" font-family="plex-400, Consolas, monospace" font-size="17" fill="#565c6b" text-anchor="end">130 contributions</text>
+<text x="580" y="152" font-family="plex-400, Consolas, monospace" font-size="17" fill="#565c6b" text-anchor="end">133 contributions</text>
 <path d="M108 412h472" fill="none" stroke="#7d8496" stroke-width="1" stroke-opacity=".35"/>
 <text x="98" y="417" font-family="plex-400, Consolas, monospace" font-size="15" fill="#565c6b" text-anchor="end">0</text>
 <path d="M108 334.67h472" fill="none" stroke="#7d8496" stroke-width="1" stroke-opacity=".35"/>
@@ -61,17 +61,17 @@
 <text x="98" y="262.33" font-family="plex-400, Consolas, monospace" font-size="15" fill="#565c6b" text-anchor="end">10</text>
 <path d="M108 180h472" fill="none" stroke="#7d8496" stroke-width="1" stroke-opacity=".35"/>
 <text x="98" y="185" font-family="plex-400, Consolas, monospace" font-size="15" fill="#565c6b" text-anchor="end">15</text>
-<path d="M108 412V412H123.73V412H139.47V412H155.2V412H170.93V412H186.67V412H202.4V412H218.13V412H233.87V412H249.6V412H265.33V412H281.07V412H296.8V350.13H312.53V288.27H328.27V350.13H344V257.33H359.73V257.33H375.47V257.33H391.2V303.73H406.93V288.27H422.67V226.4H438.4V412H454.13V272.8H469.87V288.27H485.6V412H501.33V195.47H517.07V303.73H532.8V319.2H548.53V396.53H564.27V226.4H580V412H108z" fill="#97590c" stroke="none" stroke-width="1" fill-opacity=".14"/>
-<path d="M108 412V412H123.73V412H139.47V412H155.2V412H170.93V412H186.67V412H202.4V412H218.13V412H233.87V412H249.6V412H265.33V412H281.07V412H296.8V350.13H312.53V288.27H328.27V350.13H344V257.33H359.73V257.33H375.47V257.33H391.2V303.73H406.93V288.27H422.67V226.4H438.4V412H454.13V272.8H469.87V288.27H485.6V412H501.33V195.47H517.07V303.73H532.8V319.2H548.53V396.53H564.27V226.4H580" fill="none" stroke="#97590c" stroke-width="2.4" class="draw" pathLength="1" stroke-linejoin="round"/>
-<circle cx="580" cy="226.4" r="4" fill="none" stroke="#97590c" stroke-width="0.8" class="ping"/>
-<circle cx="580" cy="226.4" r="4" fill="#97590c" />
+<path d="M108 412V412H123.73V412H139.47V412H155.2V412H170.93V412H186.67V412H202.4V412H218.13V412H233.87V412H249.6V412H265.33V412H281.07V412H296.8V350.13H312.53V288.27H328.27V350.13H344V257.33H359.73V257.33H375.47V257.33H391.2V303.73H406.93V288.27H422.67V226.4H438.4V412H454.13V272.8H469.87V288.27H485.6V412H501.33V195.47H517.07V303.73H532.8V319.2H548.53V396.53H564.27V180H580V412H108z" fill="#97590c" stroke="none" stroke-width="1" fill-opacity=".14"/>
+<path d="M108 412V412H123.73V412H139.47V412H155.2V412H170.93V412H186.67V412H202.4V412H218.13V412H233.87V412H249.6V412H265.33V412H281.07V412H296.8V350.13H312.53V288.27H328.27V350.13H344V257.33H359.73V257.33H375.47V257.33H391.2V303.73H406.93V288.27H422.67V226.4H438.4V412H454.13V272.8H469.87V288.27H485.6V412H501.33V195.47H517.07V303.73H532.8V319.2H548.53V396.53H564.27V180H580" fill="none" stroke="#97590c" stroke-width="2.4" class="draw" pathLength="1" stroke-linejoin="round"/>
+<circle cx="580" cy="180" r="4" fill="none" stroke="#97590c" stroke-width="0.8" class="ping"/>
+<circle cx="580" cy="180" r="4" fill="#97590c" />
 <text x="108" y="436" font-family="plex-400, Consolas, monospace" font-size="15" fill="#565c6b">Dec 1</text>
 <text x="218.13" y="436" font-family="plex-400, Consolas, monospace" font-size="15" fill="#565c6b">Dec 8</text>
 <text x="328.27" y="436" font-family="plex-400, Consolas, monospace" font-size="15" fill="#565c6b">Dec 15</text>
 <text x="438.4" y="436" font-family="plex-400, Consolas, monospace" font-size="15" fill="#565c6b">Dec 22</text>
 <text x="616" y="136" font-family="plex-600, Consolas, monospace" font-size="17" fill="#151b2c">All time</text>
 <rect x="616" y="150" width="164" height="100" fill="#f6f2e8" stroke="#7d8496" stroke-width="1.4" rx="3" />
-<text x="630" y="203" font-family="barlow-600, Arial Narrow, sans-serif" font-size="44" fill="#151b2c">1,034</text>
+<text x="630" y="203" font-family="barlow-600, Arial Narrow, sans-serif" font-size="44" fill="#151b2c">1,037</text>
 <text x="630" y="229" font-family="plex-400, Consolas, monospace" font-size="16" fill="#565c6b">contributions</text>
 <path transform="translate(744 164) scale(1)" d="M2.500 12H7l3-8 4 16 3-8h4.500" fill="none" stroke="#97590c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="616" y="259" width="164" height="100" fill="#f6f2e8" stroke="#7d8496" stroke-width="1.4" rx="3" />
@@ -447,16 +447,17 @@
 <path d="M683.84 981.26l10.06 3.96v27.69l-10.06 -3.96z" fill="#a4742c" stroke="none" stroke-width="1" />
 <path d="M703.96 981.26l-10.06 3.96v27.69l10.06 -3.96z" fill="#c08c40" stroke="none" stroke-width="1" />
 <path d="M693.9 977.31l10.06 3.96 -10.06 3.96 -10.06 -3.96z" fill="#dba557" stroke="none" stroke-width="1" />
-<path d="M707.24 967.42l10.06 3.96v41.54l-10.06 -3.96z" fill="#a4742c" stroke="none" stroke-width="1" />
-<path d="M727.36 967.42l-10.06 3.96v41.54l10.06 -3.96z" fill="#c08c40" stroke="none" stroke-width="1" />
-<path d="M717.3 963.46l10.06 3.96 -10.06 3.96 -10.06 -3.96z" fill="#dba557" stroke="none" stroke-width="1" />
+<path d="M707.24 957.03l10.06 3.96v51.92l-10.06 -3.96z" fill="#734304" stroke="none" stroke-width="1" />
+<path d="M727.36 957.03l-10.06 3.96v51.92l10.06 -3.96z" fill="#91570b" stroke="none" stroke-width="1" />
+<path d="M717.3 953.08l10.06 3.96 -10.06 3.96 -10.06 -3.96z" fill="#91570b" stroke="none" stroke-width="1" />
+<path d="M717.3 953.08l10.06 3.96 -10.06 3.96 -10.06 -3.96z" fill="#b06c14" stroke="none" stroke-width="1" class="twinkle" style="animation-delay:-1.3s"/>
 <path d="M648.74 989.33l10.06 3.96v24.23l-10.06 -3.96z" fill="#467f72" stroke="none" stroke-width="1" />
 <path d="M668.86 989.33l-10.06 3.96v24.23l10.06 -3.96z" fill="#5a9688" stroke="none" stroke-width="1" />
 <path d="M658.8 985.37l10.06 3.96 -10.06 3.96 -10.06 -3.96z" fill="#6fae9f" stroke="none" stroke-width="1" />
 <path d="M660.44 969.69l10.06 3.96v48.46l-10.06 -3.96z" fill="#a4742c" stroke="none" stroke-width="1" />
 <path d="M680.56 969.69l-10.06 3.96v48.46l10.06 -3.96z" fill="#c08c40" stroke="none" stroke-width="1" />
 <path d="M670.5 965.74l10.06 3.96 -10.06 3.96 -10.06 -3.96z" fill="#dba557" stroke="none" stroke-width="1" />
-<text x="776" y="722" font-family="barlow-600, Arial Narrow, sans-serif" font-size="76" fill="#97590c" text-anchor="end">544</text>
+<text x="776" y="722" font-family="barlow-600, Arial Narrow, sans-serif" font-size="76" fill="#97590c" text-anchor="end">547</text>
 <text x="776" y="750" font-family="plex-400, Consolas, monospace" font-size="17" fill="#565c6b" text-anchor="end">contributions in the past year</text>
 <circle cx="420" cy="1044" r="5" fill="#97590c" />
 <rect x="328.5" y="1072" width="183.01" height="44" fill="#f6f2e8" stroke="#97590c" stroke-width="1.6" rx="3" />
@@ -481,7 +482,7 @@
 <text x="103.33" y="1328" font-family="plex-600, Consolas, monospace" font-size="14.13" fill="#151b2c" text-anchor="middle">Repositories</text>
 <text x="103.33" y="1352" font-family="plex-400, Consolas, monospace" font-size="16" fill="#565c6b" text-anchor="middle">Silver</text>
 <circle cx="230" cy="1212" r="48" fill="#fffdf8" stroke="#dfd9ca" stroke-width="6" />
-<circle cx="230" cy="1212" r="48" fill="none" stroke="#98a4b5" stroke-width="6" class="fill" style="--part:62.37" stroke-dasharray="62.37 302.59" transform="rotate(-90 230 1212)"/>
+<circle cx="230" cy="1212" r="48" fill="none" stroke="#98a4b5" stroke-width="6" class="fill" style="--part:62.55" stroke-dasharray="62.55 302.59" transform="rotate(-90 230 1212)"/>
 <g transform="translate(202 1185) scale(0.78)">
 <path d="M18 11H6c0 13 5 20 15 22M54 11h12c0 13-5 20-15 22" fill="none" stroke="#98a4b5" stroke-width="4" stroke-linecap="round"/>
 <path d="M32 44h8v12h-8z" fill="#98a4b5" stroke="none" stroke-width="1" />
@@ -491,7 +492,7 @@
 <rect x="18" y="60" width="36" height="10" fill="#98a4b5" rx="2" />
 <path transform="translate(25 13) scale(0.92)" d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM2 12h6M16 12h6" fill="none" stroke="#465063" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text x="230" y="1302" font-family="barlow-600, Arial Narrow, sans-serif" font-size="40" fill="#151b2c" text-anchor="middle">1,034</text>
+<text x="230" y="1302" font-family="barlow-600, Arial Narrow, sans-serif" font-size="40" fill="#151b2c" text-anchor="middle">1,037</text>
 <text x="230" y="1328" font-family="plex-600, Consolas, monospace" font-size="14.13" fill="#151b2c" text-anchor="middle">Contributions</text>
 <text x="230" y="1352" font-family="plex-400, Consolas, monospace" font-size="16" fill="#565c6b" text-anchor="middle">Silver</text>
 <circle cx="356.67" cy="1212" r="48" fill="#fffdf8" stroke="#dfd9ca" stroke-width="6" />
