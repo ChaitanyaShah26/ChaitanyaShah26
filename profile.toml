@@ -1,0 +1,188 @@
+# Everything shown on the profile. Edit this file, push it, and GitHub redraws the page.
+# To see the change on your own computer first: python generator/render.py
+# Full guide: generator/README.md
+
+github = "ChaitanyaShah26"
+name = "Chaitanya Shah"
+headline = "I build AI systems and the full-stack apps around them"
+title = "AI and Data Science Engineer"
+location = "Mumbai, India"
+fields = ["AI", "LLM", "RAG", "MCP", "Agents", "Full stack"]
+
+# **bold** stands out. Leave an empty line between paragraphs.
+about = """
+I am a **GenAI Intern at FatakPay** and a final-year **B.Tech student in AI and Data Science** at Dwarkadas J. Sanghvi College of Engineering. Most of my projects pair an LLM or a small team of agents with a web app people can use.
+
+I also maintain **schematic**, an open-source Agent Skill, and wrote a hands-on **Git and GitHub guide** for beginners.
+"""
+
+
+# ---------------------------------------------------------------- LINKS
+# One to five. icon: globe, file, linkedin, mail, instagram, link, or any logo id from logos.json
+
+[[links]]
+label = "Portfolio"
+icon = "globe"
+url = "https://chaitanyashah.is-a.dev"
+
+[[links]]
+label = "Resume"
+icon = "file"
+url = "https://resume.chaitanyashah.is-a.dev"
+
+[[links]]
+label = "LinkedIn"
+icon = "linkedin"
+url = "https://www.linkedin.com/in/chaitanyav-shah"
+
+[[links]]
+label = "Email"
+icon = "mail"
+url = "mailto:hello@chaitanyashah.is-a.dev"
+
+
+# ---------------------------------------------------------------- PROJECTS
+# To add one, copy a block, paste it where you want it and change the words.
+#   live, code   links. Give one or both. The card opens live if there is one
+#   kind         a few words above the name
+#   tools        ids from generator/logos.json. Three look best
+#   color        cyan, violet, rose, green, amber, orange or blue
+#   icon         the drawing: diagram, agents, document, chart, or any icon from generator/art.py
+#   small        true makes a compact card, two to a row, after the large ones
+# Only name, text and one link are required.
+
+[[projects]]
+name = "schematic"
+kind = "Agent Skill"
+text = "Turns a short JSON spec into a clean architecture, sequence or ERD diagram"
+code = "https://github.com/ChaitanyaShah26/schematic"
+tools = ["python", "html", "chrome"]
+color = "cyan"
+icon = "diagram"
+
+[[projects]]
+name = "ADST"
+kind = "Multi-agent system"
+text = "Six agents take a raw dataset to trained models, charts and a report"
+live = "https://adst.chaitanyashah.is-a.dev"
+code = "https://github.com/ChaitanyaShah26/ADST"
+tools = ["crewai", "fastapi", "nextjs"]
+color = "violet"
+icon = "agents"
+
+# [[projects]]
+# name = "Assess Forge"
+# kind = "LLM application"
+# text = "Generates printable exam papers and solutions for teachers"
+# live = "https://assess-forge.chaitanyashah.is-a.dev"
+# code = "https://github.com/ChaitanyaShah26/assess-forge"
+# tools = ["mistral", "expressjs", "mongodb"]
+# color = "rose"
+# icon = "document"
+
+[[projects]]
+name = "FinSight AI"
+kind = "RAG application"
+text = "Financial insights with retrieval, live web search and charts"
+live = "https://finsight-ai.chaitanyashah.is-a.dev"
+tools = ["pinecone", "groq", "fastapi"]
+color = "green"
+icon = "chart"
+
+[[projects]]
+name = "NexusSearch"
+text = "AI-driven search built on a ReAct agent"
+live = "https://nexus-search.chaitanyashah.is-a.dev"
+color = "amber"
+icon = "search"
+small = true
+
+[[projects]]
+name = "LinkCut"
+text = "URL shortener with aliases and analytics"
+live = "https://urls.chaitanyashah.is-a.dev"
+color = "blue"
+icon = "link"
+small = true
+
+# [[projects]]
+# name = "Movie Vault"
+# text = "Search, discover and save movies"
+# live = "https://chaitanyashah26.github.io/movie-vault/"
+# code = "https://github.com/ChaitanyaShah26/movie-vault"
+# color = "rose"
+# icon = "film"
+# small = true
+
+# [[projects]]
+# name = "Git and GitHub guide"
+# text = "A hands-on tutorial for beginners"
+# code = "https://github.com/ChaitanyaShah26/git-github-tutorial"
+# color = "green"
+# icon = "book"
+# small = true
+
+
+# ---------------------------------------------------------------- TECH STACK
+# Every logo in generator/logos.json is shown. The ones listed under large are drawn larger.
+# shuffle: change this to any other number for a new random arrangement.
+
+[stack]
+shuffle = 1
+large = ["python", "typescript", "javascript", "react", "nextjs", "fastapi", "nodejs", "mongodb", "postgresql", "crewai", "pinecone", "huggingface"]
+
+
+# ---------------------------------------------------------------- PROFILE VIEWS
+# use: "komarev" is the counter you have always had. "own" is the backup you can host yourself,
+# explained in generator/counter/README.md. "off" hides the count.
+
+[views]
+use = "komarev"
+own_url = ""
+
+
+# ---------------------------------------------------------------- TROPHIES
+# at: what it takes to reach Bronze, Silver, Gold and Platinum. A trophy appears once it reaches Bronze.
+# Delete a block to stop showing that trophy. TROPHIES.md is written from these.
+
+[[trophies]]
+label = "Contributions"
+measure = "contributions_all_time"
+unit = "all time"
+icon = "commit"
+at = [100, 1000, 5000, 10000]
+
+[[trophies]]
+label = "Repositories"
+measure = "repos"
+unit = "public, no forks"
+icon = "repo"
+at = [5, 25, 50, 100]
+
+[[trophies]]
+label = "Stars"
+measure = "stars"
+unit = "earned"
+icon = "star"
+at = [10, 50, 200, 1000]
+
+[[trophies]]
+label = "Followers"
+measure = "followers"
+unit = "on GitHub"
+icon = "users"
+at = [10, 50, 200, 1000]
+
+[[trophies]]
+label = "Pull requests"
+measure = "merged_prs"
+unit = "merged, public"
+icon = "merge"
+at = [5, 25, 100, 500]
+
+[[trophies]]
+label = "Longest streak"
+measure = "longest_streak"
+unit = "days"
+icon = "flame"
+at = [7, 30, 100, 365]
