@@ -4,7 +4,7 @@ Written by `generator/render.py` from the trophies in `profile.toml`. Edit them 
 
 | Trophy | Bronze | Silver | Gold | Platinum | Now | Tier |
 | --- | --: | --: | --: | --: | --: | --- |
-| Contributions (all time) | 100 | 1,000 | 5,000 | 10,000 | 1,041 | Silver |
+| Contributions (all time) | 100 | 1,000 | 5,000 | 10,000 | 1,042 | Silver |
 | Repositories (public, no forks) | 5 | 25 | 50 | 100 | 29 | Silver |
 | Stars (earned) | 10 | 50 | 200 | 1,000 | 39 | Bronze |
 | Followers (on GitHub) | 10 | 50 | 200 | 1,000 | 47 | Bronze |
